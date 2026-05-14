@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎉 Happy 10th Birthday Dira & Dita! 🎉</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div
+      id="page"
+      class="relative min-h-screen overflow-hidden cursor-pointer"
+      style="background: linear-gradient(135deg, #667eea 0%, #764ba2 30%, #f093fb 60%, #f5576c 100%); background-size: 400% 400%;"
+    >
+      <div
+        class="bg-overlay"
+        style="
+          background: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.3) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(255,182,73,0.3) 0%, transparent 50%),
+                      radial-gradient(circle at 50% 80%, rgba(255,105,180,0.3) 0%, transparent 50%);
+        "
+      ></div>
+
+      <div id="confetti-host" aria-hidden="true"></div>
+      <div id="particle-host" aria-hidden="true"></div>
+
+      <div class="container">
+        <!-- Decorative Stars -->
+        <div class="absolute" style="top:40px;left:40px;font-size:30px;color:#fff;opacity:.9;" class="animate-twinkle">⭐</div>
+        <div class="absolute" style="top:64px;right:64px;font-size:24px;color:#fff;opacity:.9;animation-delay:.5s;" class="animate-twinkle">✨</div>
+        <div class="absolute" style="bottom:160px;left:80px;font-size:22px;color:#fff;opacity:.9;animation-delay:1s;" class="animate-twinkle">🌟</div>
+        <div class="absolute" style="bottom:240px;right:48px;font-size:30px;color:#fff;opacity:.9;animation-delay:1.5s;" class="animate-twinkle">💫</div>
+        <div class="absolute" style="top:33%;right:32px;font-size:20px;color:#fff;opacity:.9;animation-delay:.8s;" class="animate-twinkle">⭐</div>
+        <div class="absolute" style="top:66%;left:32px;font-size:20px;color:#fff;opacity:.9;animation-delay:1.2s;" class="animate-twinkle">✨</div>
+
+        <!-- Banner -->
+        <div class="badge animate-slide-up" style="animation-delay:0s;">
+          <span style="color:rgba(255,255,255,.9); font-size:14px; letter-spacing:.06em; text-transform:uppercase;">🎂 17 Mei 2026 🎂</span>
+        </div>
+
+        <!-- Title -->
+        <div class="title animate-slide-up" style="animation-delay:.2s; margin-top:6px;">
+          <h1 style="margin:0; font-size:52px;" class="drop-shadow">
+            Happy <span class="gradient-text">Birthday</span>
+          </h1>
+        </div>
+
+        <!-- Names -->
+        <div class="names animate-slide-up" style="animation-delay:.35s;">
+          <div class="name-box">
+            <div class="emoji">👧🏻</div>
+            <div class="name">✨ Dira ✨</div>
+          </div>
+          <div class="amp animate-heart-beat">&amp;</div>
+          <div class="name-box" style="transform:translateY(2px);">
+            <div class="emoji" style="animation-delay:.4s;">👧🏻</div>
+            <div class="name">✨ Dita ✨</div>
+          </div>
+        </div>
+
+        <!-- Age Badge -->
+        <div class="badge animate-glow-pulse" style="margin-top:10px; opacity:1;">
+          <span style="font-size:34px;">🎂</span>
+          <span style="font-size:34px; font-weight:800; color:#fff;">
+            Turning <span style="background-image:linear-gradient(90deg,#fde68a,#fbcfe8); background-size:200% 200%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:rainbow 3s ease infinite; font-size:42px;">10</span> Years Old!
+          </span>
+          <span style="font-size:34px;">🎂</span>
+        </div>
+
+        <!-- Birthday Date -->
+        <p style="color:rgba(255,255,255,.8); font-size:18px; margin:6px 0; opacity:1;" class="animate-slide-up" >
+          🗓️ Born: <span style="font-weight:700; color:#fff;">17 Mei 2016</span>
+        </p>
+
+        <!-- Cake -->
+        <div id="cake-wrap" class="cake-wrap" style="opacity:0; transform:scale(.5);">
+          <div class="candle-container" id="candle-button" title="Klik lilin untuk meniupnya!">
+            <div style="text-align:center;">
+              <div class="candles">
+                <!-- left candle (has) -->
+                <div style="position:relative;">
+                  <div class="candle-body"></div>
+                  <div class="flame" style="display:block;">
+                    <div class="flame-inner"></div>
+                    <div class="smoke" style="display:none;">💨</div>
+                  </div>
+                </div>
+                <!-- middle candle (no candle? original [1,0,1] ) -->
+                <div style="width:12px; height:44px;"></div>
+                <!-- right candle (has) -->
+                <div style="position:relative;">
+                  <div class="candle-body"></div>
+                  <div class="flame" style="display:block;">
+                    <div class="flame-inner"></div>
+                    <div class="smoke" style="display:none;">💨</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cake-layers">
+                <div class="layer-top">
+                  <div style="display:flex; gap:4px;">
+                    <span>🍓</span><span>🍒</span><span>🍓</span>
+                  </div>
+                </div>
+                <div class="layer-mid"></div>
+                <div class="layer-bot">
+                  <span style="font-size:20px;">🎉</span>
+                  <span style="font-size:14px; font-weight:800; color:#c2410c;">10</span>
+                  <span style="font-size:20px;">🎉</span>
+                </div>
+                <div class="plate"></div>
+              </div>
+
+              <p class="hint" id="candle-hint">👆 Klik lilin untuk meniupnya!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wishes -->
+        <div class="section-card animate-slide-up" style="animation-delay:.6s; margin-top:6px;">
+          <h3 style="text-align:center; margin:0 0 12px; font-size:26px; font-weight:800; color:#fff;">💝 Ucapan Selamat 💝</h3>
+          <p style="text-align:center; margin:0; color:rgba(255,255,255,.9); font-size:18px; line-height:1.5;">
+            Selamat ulang tahun yang ke-10,
+            <span style="font-weight:800; background:linear-gradient(90deg,#fde68a,#fbcfe8); -webkit-background-clip:text; background-clip:text; color:transparent;">Dira &amp; Dita</span>
+            ! 🎉🎂
+          </p>
+          <p style="text-align:center; margin:10px 0 0; color:rgba(255,255,255,.8); font-size:14px; line-height:1.5;">
+            Semoga kalian berdua selalu sehat, bahagia, dan menjadi anak yang pintar serta berbakti kepada orang tua. Teruslah bersinar dan jadilah kebanggaan keluarga! 🌟💖
+          </p>
+          <div style="display:flex; justify-content:center; gap:12px; margin-top:16px; font-size:28px;">
+            <span class="animate-bounce-gentle" style="animation-delay:0s">🎈</span>
+            <span class="animate-bounce-gentle" style="animation-delay:.2s">🎉</span>
+            <span class="animate-bounce-gentle" style="animation-delay:.4s">🎊</span>
+            <span class="animate-bounce-gentle" style="animation-delay:.6s">🎁</span>
+            <span class="animate-bounce-gentle" style="animation-delay:.8s">🎈</span>
+          </div>
+        </div>
+
+        <div class="balloons-left animate-float" style="left:18px; font-size:64px;">🎈</div>
+        <div class="balloons-left alt animate-float-delayed" style="left:56px; font-size:56px;">🎈</div>
+        <div class="balloons-right animate-float" style="right:18px; font-size:64px;">🎈</div>
+        <div class="balloons-right animate-float-delayed" style="right:56px; font-size:56px; bottom:48px;">🎈</div>
+
+        <div style="margin-top:20px; opacity:.6; text-align:center; font-size:12px;">
+          🎀 Dibuat dengan ❤️ untuk Dira &amp; Dita 🎀
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+
